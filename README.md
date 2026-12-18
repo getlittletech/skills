@@ -31,7 +31,42 @@ Agent skills that make coding with AI fun again. Get your sanity back.
 
 ## Install
 
-Copy the skill folders into your agent's skills folder, for example:
+The easiest way is the [`skills`](https://github.com/vercel-labs/skills) CLI. It needs **Node.js 22.20 or newer**.
+
+Install all skills for your user globally:
+
+```
+npx skills add getlittletech/skills -g
+```
+
+It asks which agents to install for. To skip the questions, name the agent and add `--yes`:
+
+```
+npx skills add getlittletech/skills -g -a codex --yes
+npx skills add getlittletech/skills -g -a claude-code --yes
+```
+
+Only some skills:
+
+```
+npx skills add getlittletech/skills --skill sane-steps --skill sane-explain -g
+```
+
+Only for one project: run the command from the project root without `-g`.
+The skills then go into the project, so you can commit them and share them with your team.
+
+Useful extras:
+
+```
+npx skills add getlittletech/skills --list   # see the skills in this repo
+npx skills ls -g                            # see what you have installed, and where
+npx skills update -g                        # get the latest versions
+npx skills remove sane-explain -g           # remove a skill
+```
+
+### Without the CLI
+
+Copy the folders from `skills/` into your agent's skills folder, for example:
 
     ~/.agents/skills/sane-steps/SKILL.md
     ~/.agents/skills/sane-diff/SKILL.md
