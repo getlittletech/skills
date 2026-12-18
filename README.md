@@ -23,12 +23,19 @@ Agent skills that make coding with AI fun again. Get your sanity back.
   sane-diff only reads the PR: it never runs its code and never posts to GitHub.
   It needs `git`, Python 3, and the GitHub CLI (`gh`) for PRs.
 
+- **sane-explain**: understand code in a stack you don't know.
+  `/sane-explain` explains pasted code, your editor selection, or the open file:
+  what it does, step by step, and the syntax and idioms that are new to you.
+  `/sane-explain full` goes through the code line by line.
+  It answers fast from what the model already knows, and checks docs only if you ask.
+
 ## Install
 
 Copy the skill folders into your agent's skills folder, for example:
 
     ~/.agents/skills/sane-steps/SKILL.md
     ~/.agents/skills/sane-diff/SKILL.md
+    ~/.agents/skills/sane-explain/SKILL.md
 
 Copy the whole `sane-diff` folder, including its `scripts` folder.
 
